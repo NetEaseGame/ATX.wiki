@@ -67,3 +67,9 @@ $ npm i -g ios-deploy
 ```
 $ pip install pyipa
 ```
+
+# 参考资料
+- [2012年的文章关于UIAutomation, 4年的时间也没有让它褪色](http://blog.manbolo.com/2012/04/08/ios-automated-tests-with-uiautomation)
+- [Apple Provisioning Profile 图文介绍](http://ryantang.me/blog/2013/11/28/apple-account-3/)
+- [iOS Provisioning Profile(Certificate)与Code Signing详解](http://blog.csdn.net/phunxm/article/details/42685597)
+- Relevant Projects [python-wda](https://github.com/codeskyblue/python-wda)
