@@ -16,3 +16,8 @@ pip install http://o8oookdsx.qnssl.com/opencv_python-2.4.12-cp27-none-win_amd64.
 ```sh
 pip install --upgrade --pre atx
 ```
+
+## FAQ
+1. Windows user may found install pyyaml failed.
+    
+    Just download the pyyaml wheel file and install with pip. <http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyyaml>
