@@ -7,7 +7,7 @@ iOS测试因为其管理的严格以及文档的困乏，使得其自动化实�
 这个几乎是开发测试必装的一个工具，你懂的
 
 ## Numpy
-python的一个用于数据处理的库，安装方法 `brew install numpy`
+python的一个用于数据处理的库，安装方法 `brew install numpy`, numpy的版本需要`1.11.0`以上
 
 部分电脑中可以会有低版本的numpy, 但是又卸载不掉, 就需要参考这篇文章 [如何卸载mac上的numpy](http://blog.csdn.net/hqzxsc2006/article/details/51602654)了
 
