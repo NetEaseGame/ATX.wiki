@@ -3,6 +3,16 @@ iOS测试因为其管理的严格以及文档的困乏，使得其自动化实�
 # 基础工具(Necessary)
 下面的这些东西都是必须安装的，一个不要漏
 
+## Brew
+Mac上，brew是必装的一个东西，安装方法参考 <http://brew.sh/>
+
+## Python
+```sh
+$ brew install python
+$ which python
+# expect output /usr/local/bin/python
+```
+
 ## Xcode
 这个几乎是开发测试必装的一个工具，你懂的
 
