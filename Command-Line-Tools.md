@@ -38,6 +38,7 @@ python -m atx --help
 
 3. tcpproxy
 
+	老实说这个命令有时候会崩溃，用Go语言写的`tcp-proxy`稳定性会更高一点，参考[这里](https://github.com/jpillora/go-tcp-proxy)
 	简单的tcp转发工具，目前用在了模拟器的转发上面，对于海马玩模拟器，使用方法
 
 	* 在一台运行这海马玩的电脑上运行 `python -matx tcpproxy`
