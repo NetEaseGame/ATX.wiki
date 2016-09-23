@@ -1,7 +1,7 @@
-## iOS 测试常见问题
+# iOS Common Issues
 Mainly about the WebDriverAgent
 
-### The bundle “WebDriverAgentRunner” couldn’t be loaded because it is damaged or missing necessary resources. Try reinstalling the bundle.
+## The bundle “WebDriverAgentRunner” couldn’t be loaded because it is damaged or missing necessary resources. Try reinstalling the bundle.
 
 Gitter上的回答 by <https://github.com/CXingL>
 
@@ -18,6 +18,10 @@ Gitter上的回答 by <https://github.com/CXingL>
 1. 重启iPhone
 1. 重启Mac
 1. 更新XCode
+
+# Android Common Issues
+## uiautomator.JsonRPCError: JsonRPC Error code: 0, Message: java.lang.IllegalStateException: UiAutomation not connected!
+还没有复线过
 
 ## 如果连接远程机器上的安卓设备
 远程机器上使用如下命令启动命令
@@ -67,7 +71,7 @@ adb uninstall com.github.uiautomator
 adb uninstall com.github.uiautomator.test
 ```
 
-## 卸载Android上的测试软件
+## How to uninstall android test stuff?
 ```
 adb uninstall com.github.uiautomator
 adb uninstall com.github.uiautomator.test
@@ -90,3 +94,5 @@ adb shell ime set com.netease.atx.assistant/.ime.Utf7ImeService
 ```
 adb shell ime disable com.netease.atx.assistant/.ime.Utf7ImeService
 ```
+
+部分模拟器可能并不支持，需要使用模拟器特定的API，或者使用 `adb shell input text some-text`
