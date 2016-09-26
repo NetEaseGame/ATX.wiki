@@ -1,1 +1,1 @@
-Welcome to the AutomatorX wiki!
+Welcome to the AutomatorX wiki
