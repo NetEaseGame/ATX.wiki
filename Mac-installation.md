@@ -25,7 +25,8 @@ python的一个用于数据处理的库，安装方法 `brew install numpy`, num
 brew安装opencv其实比较简单, 只是时间稍微长点，喝杯茶慢慢的等就好了
 
 ```
-brew install python pillow opencv
+brew install homebrew/science/opencv
+brew install pillow # for image process
 ```
 
 ## AutomatorX
