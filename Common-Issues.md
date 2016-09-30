@@ -18,6 +18,18 @@ run完`./Scripts/bootstrap.sh`把需要的库都down下来了,但是`WebDriverAg
 1. 重启Mac
 1. 更新XCode
 
+## ideviceinstaller is not working with iOS 10.0 version(Could not connect to lockdownd. Exiting.)
+1. Firstly, you can try "sudo chmod -R 777 /var/db/lockdown/". If it does not work, please try step 2
+2. Reinstall ideviceinstaller and libimobiledevice, as the following:
+    brew uninstall ideviceinstaller
+    brew uninstall libimobiledevice
+    brew install --HEAD libimobiledevice
+    brew link --overwrite libimobiledevice
+    brew install ideviceinstaller
+    brew link --overwrite ideviceinstaller
+
+
+
 # Android Common Issues
 ## uiautomator.JsonRPCError: JsonRPC Error code: 0, Message: java.lang.IllegalStateException: UiAutomation not connected!
 还没有复线过
