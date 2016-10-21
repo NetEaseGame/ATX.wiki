@@ -66,7 +66,7 @@ xcodebuild -project WebDriverAgent.xcodeproj \
 这部分当然就是可装可不装的
 
 ```
-$ brew install libmobiledevice # required
+$ brew install libimobiledevice # required
 $ brew install homebrew/fuse/ifuse # optional
 
 $ brew install node # skip if you already have node or nvm installed.
