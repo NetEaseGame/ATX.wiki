@@ -108,3 +108,13 @@ adb shell ime disable com.netease.atx.assistant/.ime.Utf7ImeService
 ```
 
 部分模拟器可能并不支持，需要使用模拟器特定的API，或者使用 `adb shell input text some-text`
+
+## 测试小米手机提示 java.lang.SecurityException: Injecting to another application
+```
+java.lang.SecurityException: Injecting to another application
+requires INJECT_EVENTS permission
+```
+
+解决办法：
+
+进入开发者选项，开启选择 `USB调试（安全设置)` 该选项的描述信息为 *允许通过USB调试修改权限或模拟点击*
