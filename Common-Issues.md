@@ -71,6 +71,9 @@ d.resolution = (1080, 1920)
 
 很多模拟器的引擎是VirutualBox，其实还可以通过VirtualBox的接口来截图，这种方法更快一点，不过看说明安装似乎很复杂，试验了下也没成功，若是有人搞定了，可以分享下
 
+- iTools模拟器: `adb connect 127.0.0.1:54001`
+- 海马玩：`adb connect 127.0.0.1:26944`
+
 ## minicap是什么, 如何安装?
 minicap是[openstf](https://github.com/openstf)开源项目中的一个子项目，用于手机快速的截图. 连接手机到电脑上之后，简单的安装方法 `python -matx minicap` 
 _注意：请不要在模拟器上尝试_
