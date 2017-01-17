@@ -22,7 +22,7 @@ pip install --upgrade --pre atx
 
 If already installed, just skip the part. recommend version `1.0.36`
 
-* Download address 1: <https://github.com/codeskyblue/AutomatorX/releases/download/1.0.12/adb-1.0.36.zip>
+* Download address 1: <https://github.com/NetEaseGame/AutomatorX/releases/download/1.0.12/adb-win-1.0.36.zip>
 * Download address 2: <https://developer.android.com/studio/index.html> just download android-sdk
 * Download address 3: <http://adbshell.com> (this site update not too fast)
 
