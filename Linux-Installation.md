@@ -5,10 +5,7 @@ To install opencv 2.4.11, you can try the following scripts.
 ```
 # install dependencies
 sudo apt-get update
-sudo apt-get install -y build-essential
-sudo apt-get install -y cmake
-sudo apt-get install -y libgtk2.0-dev
-sudo apt-get install -y pkg-config
+sudo apt-get install -y build-essential cmake libgtk2.0-dev pkg-config
 sudo apt-get install -y python-numpy python-dev
 sudo apt-get install -y libavcodec-dev libavformat-dev libswscale-dev
 sudo apt-get install -y libjpeg-dev libpng-dev libtiff-dev libjasper-dev
