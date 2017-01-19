@@ -17,6 +17,12 @@ pip install http://o8oookdsx.qnssl.com/opencv_python-2.4.12-cp27-none-win_amd64.
 pip install --upgrade --pre atx
 ```
 
+国内安装因为网络慢的问题，可以用豆瓣提供的pypi软件源, 速度快的飞起
+
+```
+pip install --upgrade --pre atx -i https://pypi.doubanio.com/simple/
+```
+
 ## Android ADB
 - Install `ADB` (Android Debug Bridge)
 
