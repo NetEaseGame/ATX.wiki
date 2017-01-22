@@ -1,27 +1,13 @@
-iOS的测试只能在Mac上，Windows上的用户请自觉前往苹果官网购买
-
 ## OpenCV
-windows推荐直接通过pip安装,
-
+如果需要SIFT功能，需要改用python2，并修改opencv的安装方法修改为。
 ```
-# For Win32
+# For Win 32位
 pip install http://o8oookdsx.qnssl.com/opencv_python-2.4.12-cp27-none-win32.whl
-# For AMD64
+# For Win 64位
 pip install http://o8oookdsx.qnssl.com/opencv_python-2.4.12-cp27-none-win_amd64.whl
 ```
 
 如果pip安装遇到问题，也可以把相应的numpy和opencv下载下来。然后在本地安装 [备用下载地址](https://github.com/NetEase/aircv/releases)，安装方法很简单，例如 `pip install opencv??.whl`, pip最好版本高一点(>=8.1.0)，避免出错。
-
-## AutomatorX
-```sh
-pip install --upgrade --pre atx
-```
-
-国内安装因为网络慢的问题，可以用豆瓣提供的pypi软件源, 速度快的飞起
-
-```
-pip install --upgrade --pre atx -i https://pypi.doubanio.com/simple/
-```
 
 ## Android ADB
 - Install `ADB` (Android Debug Bridge)
