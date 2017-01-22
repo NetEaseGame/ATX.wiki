@@ -16,12 +16,7 @@ $ which python
 ## Xcode
 这个几乎是开发测试必装的一个工具，你懂的
 
-## Numpy
-python的一个用于数据处理的库，安装方法 `brew install numpy`, numpy的版本需要`1.11.0`以上
-
-部分电脑中可以会有低版本的numpy, 但是又卸载不掉, 就需要参考这篇文章 [如何卸载mac上的numpy](http://blog.csdn.net/hqzxsc2006/article/details/51602654)了
-
-## OpenCV
+## OpenCV（如果安装过了，可以跳过）
 brew安装opencv其实比较简单, 只是时间稍微长点，喝杯茶慢慢的等就好了
 
 ```
@@ -78,6 +73,9 @@ $ npm i -g ios-deploy
 ```
 $ pip install pyipa
 ```
+
+# 可能的问题
+部分电脑中可以会有低版本的numpy, 但是又卸载不掉, 就需要参考这篇文章 [如何卸载mac上的numpy](http://blog.csdn.net/hqzxsc2006/article/details/51602654)了
 
 # 参考资料
 - [2012年的文章关于UIAutomation, 4年的时间也没有让它褪色](http://blog.manbolo.com/2012/04/08/ios-automated-tests-with-uiautomation)
