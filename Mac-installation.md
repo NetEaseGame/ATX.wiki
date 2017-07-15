@@ -13,25 +13,19 @@ $ which python
 # expect output /usr/local/bin/python
 ```
 
-## Xcode
-这个几乎是开发测试必装的一个工具，你懂的
-
-## OpenCV（如果安装过了，可以跳过）
-brew安装opencv其实比较简单, 只是时间稍微长点，喝杯茶慢慢的等就好了
-
-```
-brew install homebrew/science/opencv
-brew install pillow # for image process
-```
-
-## AutomatorX
-
-ATX本身就是一个pytohn库, 所以安装起来比较简单
+先安装virtualenv，然后安装atx和opencv
 
 ```sh
-pip install --pre --upgrade atx
+$ pip install virtualenv
+$ virtualenv venv
+$ . venv/bin/activate
+$ pip install --upgrade --pre atx
+$ pip install opencv_contrib_python
 ```
-`--pre` 表示预览版本, `--upgrade` 是更新的意思
+
+其中 `--pre` 表示预览版本, `--upgrade` 是更新的意思
+
+过去是通过brew安装的opencv ~~brew install homebrew/science/opencv~~ 但是这种安装方式速度太慢已经不推荐了
 
 # 可选工具
 如果测试安卓的话，需要安装下adb，安装方法 `brew install android-platform-tools`
