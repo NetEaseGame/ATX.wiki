@@ -1,5 +1,4 @@
-# Opencv installation
-
+# Build and install opencv manualy
 To install opencv 2.4.11, you can try the following scripts.
 
 ```
