@@ -14,9 +14,9 @@ pip install http://o8oookdsx.qnssl.com/opencv_python-2.4.12-cp27-none-win_amd64.
 
 If already installed, just skip the part. recommend version `1.0.36`
 
-* Download address 1: <https://github.com/NetEaseGame/AutomatorX/releases/download/1.0.12/adb-win-1.0.36.zip>
-* Download address 2: <https://developer.android.com/studio/index.html> just download android-sdk
-* Download address 3: <http://adbshell.com> (this site update not too fast)
+* Download address 1: <https://dl.google.com/android/repository/platform-tools-latest-windows.zip>
+* Download address 2: <<https://github.com/NetEaseGame/AutomatorX/releases/download/1.0.12/adb-win-1.0.36.zip>
+* Download address 3: <http://adbshell.com> (this site update is very slow)
 
 After download, add `adb.exe` to PATH
 
