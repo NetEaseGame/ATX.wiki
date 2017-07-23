@@ -1,14 +1,3 @@
-## OpenCV
-如果需要SIFT功能，需要改用python2，并修改opencv的安装方法修改为。
-```
-# For Win 32位
-pip install http://o8oookdsx.qnssl.com/opencv_python-2.4.12-cp27-none-win32.whl
-# For Win 64位
-pip install http://o8oookdsx.qnssl.com/opencv_python-2.4.12-cp27-none-win_amd64.whl
-```
-
-如果pip安装遇到问题，也可以把相应的numpy和opencv下载下来。然后在本地安装 [备用下载地址](https://github.com/NetEase/aircv/releases)，安装方法很简单，例如 `pip install opencv??.whl`, pip最好版本高一点(>=8.1.0)，避免出错。
-
 ## Android ADB
 - Install `ADB` (Android Debug Bridge)
 
